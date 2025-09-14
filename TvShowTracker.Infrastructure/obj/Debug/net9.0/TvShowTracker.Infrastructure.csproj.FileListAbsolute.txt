@@ -1,0 +1,15 @@
+/Users/raphaelbusquet/Documents/GitHub/TvShowTrackerAPI/TvShowTracker.Infrastructure/obj/Debug/net9.0/TvShowTracker.Infrastructure.csproj.AssemblyReference.cache
+/Users/raphaelbusquet/Documents/GitHub/TvShowTrackerAPI/TvShowTracker.Infrastructure/obj/Debug/net9.0/TvShowTracker.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/Users/raphaelbusquet/Documents/GitHub/TvShowTrackerAPI/TvShowTracker.Infrastructure/obj/Debug/net9.0/TvShowTracker.Infrastructure.AssemblyInfoInputs.cache
+/Users/raphaelbusquet/Documents/GitHub/TvShowTrackerAPI/TvShowTracker.Infrastructure/obj/Debug/net9.0/TvShowTracker.Infrastructure.AssemblyInfo.cs
+/Users/raphaelbusquet/Documents/GitHub/TvShowTrackerAPI/TvShowTracker.Infrastructure/obj/Debug/net9.0/TvShowTracker.Infrastructure.csproj.CoreCompileInputs.cache
+/Users/raphaelbusquet/Documents/GitHub/TvShowTrackerAPI/TvShowTracker.Infrastructure/bin/Debug/net9.0/TvShowTracker.Infrastructure.deps.json
+/Users/raphaelbusquet/Documents/GitHub/TvShowTrackerAPI/TvShowTracker.Infrastructure/bin/Debug/net9.0/TvShowTracker.Infrastructure.dll
+/Users/raphaelbusquet/Documents/GitHub/TvShowTrackerAPI/TvShowTracker.Infrastructure/bin/Debug/net9.0/TvShowTracker.Infrastructure.pdb
+/Users/raphaelbusquet/Documents/GitHub/TvShowTrackerAPI/TvShowTracker.Infrastructure/bin/Debug/net9.0/TvShowTracker.Core.dll
+/Users/raphaelbusquet/Documents/GitHub/TvShowTrackerAPI/TvShowTracker.Infrastructure/bin/Debug/net9.0/TvShowTracker.Core.pdb
+/Users/raphaelbusquet/Documents/GitHub/TvShowTrackerAPI/TvShowTracker.Infrastructure/obj/Debug/net9.0/TvShowTr.D7DA9C3D.Up2Date
+/Users/raphaelbusquet/Documents/GitHub/TvShowTrackerAPI/TvShowTracker.Infrastructure/obj/Debug/net9.0/TvShowTracker.Infrastructure.dll
+/Users/raphaelbusquet/Documents/GitHub/TvShowTrackerAPI/TvShowTracker.Infrastructure/obj/Debug/net9.0/refint/TvShowTracker.Infrastructure.dll
+/Users/raphaelbusquet/Documents/GitHub/TvShowTrackerAPI/TvShowTracker.Infrastructure/obj/Debug/net9.0/TvShowTracker.Infrastructure.pdb
+/Users/raphaelbusquet/Documents/GitHub/TvShowTrackerAPI/TvShowTracker.Infrastructure/obj/Debug/net9.0/ref/TvShowTracker.Infrastructure.dll

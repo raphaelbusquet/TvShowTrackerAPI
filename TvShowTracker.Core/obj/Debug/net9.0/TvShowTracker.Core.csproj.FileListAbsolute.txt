@@ -1,0 +1,11 @@
+/Users/raphaelbusquet/Documents/GitHub/TvShowTrackerAPI/TvShowTracker.Core/bin/Debug/net9.0/TvShowTracker.Core.deps.json
+/Users/raphaelbusquet/Documents/GitHub/TvShowTrackerAPI/TvShowTracker.Core/bin/Debug/net9.0/TvShowTracker.Core.dll
+/Users/raphaelbusquet/Documents/GitHub/TvShowTrackerAPI/TvShowTracker.Core/bin/Debug/net9.0/TvShowTracker.Core.pdb
+/Users/raphaelbusquet/Documents/GitHub/TvShowTrackerAPI/TvShowTracker.Core/obj/Debug/net9.0/TvShowTracker.Core.GeneratedMSBuildEditorConfig.editorconfig
+/Users/raphaelbusquet/Documents/GitHub/TvShowTrackerAPI/TvShowTracker.Core/obj/Debug/net9.0/TvShowTracker.Core.AssemblyInfoInputs.cache
+/Users/raphaelbusquet/Documents/GitHub/TvShowTrackerAPI/TvShowTracker.Core/obj/Debug/net9.0/TvShowTracker.Core.AssemblyInfo.cs
+/Users/raphaelbusquet/Documents/GitHub/TvShowTrackerAPI/TvShowTracker.Core/obj/Debug/net9.0/TvShowTracker.Core.csproj.CoreCompileInputs.cache
+/Users/raphaelbusquet/Documents/GitHub/TvShowTrackerAPI/TvShowTracker.Core/obj/Debug/net9.0/TvShowTracker.Core.dll
+/Users/raphaelbusquet/Documents/GitHub/TvShowTrackerAPI/TvShowTracker.Core/obj/Debug/net9.0/refint/TvShowTracker.Core.dll
+/Users/raphaelbusquet/Documents/GitHub/TvShowTrackerAPI/TvShowTracker.Core/obj/Debug/net9.0/TvShowTracker.Core.pdb
+/Users/raphaelbusquet/Documents/GitHub/TvShowTrackerAPI/TvShowTracker.Core/obj/Debug/net9.0/ref/TvShowTracker.Core.dll
